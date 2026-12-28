@@ -1,0 +1,12 @@
+torch
+torchvision
+timm
+tensorflow
+pandas
+numpy
+matplotlib
+pillow
+tqdm
+kaggle
+seaborn
+opencv-python
