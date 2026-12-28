@@ -28,6 +28,10 @@
 
 主要難點是每類圖片少、品種之間外觀相近，而且類別數量不平均。log loss 不只看答對與否，也會懲罰「很有把握但答錯」的預測，因此機率的準確度很重要。
 
+各品種的圖片數量：
+
+![各品種圖片數量](docs/images/breed_distribution.png)
+
 資料分析見 `notebooks/00_eda.ipynb`。
 
 ## 方法
@@ -66,8 +70,6 @@ Log loss 是當時每次實驗記錄的 Kaggle 成績；驗證準確率取自 no
 | 11 | ResNet50 + Inception-ResNet-v2 | SGD + Plateau | 未保留 | 0.80398 |
 | 12 | 三模型融合 | SGD，骨幹凍結 | 未保留 | **0.60968** |
 | 13 | Xception + ResNet50 + 額外資料 | AdamW + Warmup Cosine | 95.67% | 0.17069（不可直接比較） |
-
-Notebook 印出的「Test Accuracy」是用驗證集計算的，不是競賽測試集的成績。
 
 ### 關於實驗 13 的 0.17069
 
